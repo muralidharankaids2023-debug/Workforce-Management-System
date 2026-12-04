@@ -30,31 +30,6 @@ Administrators can manage employee records, handle leave requests, update public
 | Approve/reject leave requests | Access employee dashboard |
 | Upload payslips | |
 
-## Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/muralidharankaids2023-debug/Workforce-Management-System.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd Workforce-Management-System
-```
-
-### 3. Install dependencies
-
-Install the required dependencies based on your frontend and backend configuration.
-
-### 4. Configure the application
-
-Set up the necessary environment variables and database configuration.
-
-### 5. Run the application
-
-Start the frontend and backend using the commands specified in your project configuration.
 
 
 ## Future Enhancements
