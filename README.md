@@ -1,53 +1,87 @@
-Workforce Management System
+# Workforce Management System
 
-About the Project
+## About the Project
 
-The Workforce Management System is a web-based application designed to simplify and streamline employee management operations. It provides separate interactive dashboards for administrators and employees, making workforce-related activities easier to manage and access.
+The **Workforce Management System** is a web-based application designed to simplify and streamline employee management operations. It provides separate interactive dashboards for administrators and employees, making workforce-related activities easier to manage and access.
 
 Administrators can manage employee records, handle leave requests, update public holidays, and upload payslips. Employees can access their payslips, upload documents, and view their timesheets through their dashboard.
 
-The main goal of this project is to improve workforce management by providing a centralized platform for both administrators and employees.
+## Features
 
-Features
+### Admin Dashboard
+- Add new employees and manage employee records.
+- Block or unblock employee accounts.
+- Set and update public holidays.
+- Approve or reject employee leave requests.
+- Upload employee payslips.
 
-Admin Dashboard
+### Employee Dashboard
+- View and download payslips.
+- Upload required documents.
+- View timesheet information.
 
-Employee Management: Add new employees and manage employee records.
+## User Roles
 
-Block/Unblock Employees: Control employee access by blocking or unblocking employee accounts.
+| Admin | Employee |
+|---|---|
+| Manage employee records | Download payslips |
+| Block/unblock employees | Upload documents |
+| Manage public holidays | View timesheets |
+| Approve/reject leave requests | Access employee dashboard |
+| Upload payslips | |
 
-Public Holiday Management: Set and update public holidays.
+## Installation and Setup
 
-Leave Management: Review leave requests and approve or reject them.
+### 1. Clone the repository
 
-Payslip Management: Upload employee payslips for employees to access.
+```bash
+git clone https://github.com/muralidharankaids2023-debug/Workforce-Management-System.git
+```
 
-Employee Dashboard
+### 2. Navigate to the project directory
 
-Payslip Download: View and download uploaded payslips.
+```bash
+cd Workforce-Management-System
+```
 
-Document Upload: Upload required employee documents.
+### 3. Install dependencies
 
-Timesheet Management: View timesheet information.
+Install the required dependencies based on your frontend and backend configuration.
 
-User Roles
+### 4. Configure the application
 
-Admin
+Set up the necessary environment variables and database configuration.
 
-Employee
+### 5. Run the application
 
-Manage employee records
+Start the frontend and backend using the commands specified in your project configuration.
 
-Download payslips
+## Screenshots
 
-Block/unblock employees
+Add screenshots of your application here.
 
-Upload documents
+### Admin Dashboard
+_Add admin dashboard screenshot here._
 
-Manage public holidays
+### Employee Dashboard
+_Add employee dashboard screenshot here._
 
-View timesheets
+## Future Enhancements
 
-Approve/reject leave requests
+- Attendance tracking and reporting.
+- Employee profile management.
+- Automated email notifications.
+- Advanced workforce analytics.
+- Improved dashboard customization.
 
-Access employee dashboard
+## Project Objective
+
+The main objective of this project is to provide a centralized platform for managing workforce activities, reducing manual administrative work, and improving accessibility for both administrators and employees.
+
+## Author
+
+**Muralidharan K**
+
+## GitHub Repository
+
+[Workforce Management System](https://github.com/muralidharankaids2023-debug/Workforce-Management-System)
