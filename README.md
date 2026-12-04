@@ -56,15 +56,6 @@ Set up the necessary environment variables and database configuration.
 
 Start the frontend and backend using the commands specified in your project configuration.
 
-## Screenshots
-
-Add screenshots of your application here.
-
-### Admin Dashboard
-_Add admin dashboard screenshot here._
-
-### Employee Dashboard
-_Add employee dashboard screenshot here._
 
 ## Future Enhancements
 
